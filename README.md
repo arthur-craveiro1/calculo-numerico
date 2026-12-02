@@ -20,6 +20,7 @@ calculo-numerico/
 │   ├── GIF_Atividade_1.gif
 │   └── eliminacao_gauss_3d_equacoes.gif
 ├── stencil_calculo_numerico.txt # Guia rápido de Python e bibliotecas numéricas
+├── poesia matematica.md        # Poema de Álvaro de Campos sobre o binómio de Newton
 ├── requirements.txt            # Dependências Python do projeto
 ├── .gitignore                  # Arquivos e pastas ignorados pelo Git
 └── README.md                   # Apresentação e instruções de uso
@@ -34,6 +35,9 @@ calculo-numerico/
   gráficos e animações.
 - **[stencil_calculo_numerico.txt](stencil_calculo_numerico.txt):** referência
   rápida de sintaxe Python e funções de bibliotecas usadas em cálculo numérico.
+- **[poesia matematica.md](poesia%20matematica.md):** poema de Álvaro de Campos,
+  heterônimo de Fernando Pessoa, que aproxima a beleza do binómio de Newton
+  à da Vénus de Milo, com referência bibliográfica e link para a fonte.
 - **[requirements.txt](requirements.txt):** lista as bibliotecas necessárias
   para trabalhar com os cadernos.
 
